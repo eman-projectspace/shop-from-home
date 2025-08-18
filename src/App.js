@@ -9,6 +9,7 @@ import Products from './pages/Products1';
 import Cart from './pages/Cart1';
 import Navbar from './components/Navbar';
 import { CartProvider } from './context/CartContext';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
             <Route path="/about" element={<About />} />
           </Routes>
         </div>
+        <Footer />
       </Router>
     </CartProvider>
   );
