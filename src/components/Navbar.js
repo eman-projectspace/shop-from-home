@@ -8,12 +8,17 @@ function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <nav className="bg-white shadow-md sticky top-0 z-50">
+    <nav className="bg-white shadow-lg sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 py-4">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <Link to="/" className="text-2xl font-bold text-purple-700 hover:text-purple-800 transition-colors">
-            Shop from Home
+          <Link
+            to="/"
+            className="text-3xl font-extrabold tracking-wide bg-clip-text text-transparent 
+             bg-gradient-to-r from-purple-600 via-pink-500 to-yellow-400 
+             drop-shadow-lg hover:scale-110 transition-transform duration-300"
+          >
+            SFH
           </Link>
 
           {/* Desktop Navigation */}
@@ -27,7 +32,7 @@ function Navbar() {
             <Link to="/about" className="text-gray-700 hover:text-purple-700 font-medium transition-colors">
               About
             </Link>
-            
+
             {/* Cart with Count */}
             <Link to="/cart" className="relative text-gray-700 hover:text-purple-700 transition-colors">
               <ShoppingCart className="w-6 h-6" />
@@ -52,29 +57,29 @@ function Navbar() {
         {isMobileMenuOpen && (
           <div className="md:hidden mt-4 pb-4 border-t border-gray-200">
             <div className="flex flex-col space-y-4 pt-4">
-              <Link 
-                to="/" 
+              <Link
+                to="/"
                 className="text-gray-700 hover:text-purple-700 font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Home
               </Link>
-              <Link 
-                to="/products" 
+              <Link
+                to="/products"
                 className="text-gray-700 hover:text-purple-700 font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 Products
               </Link>
-              <Link 
-                to="/about" 
+              <Link
+                to="/about"
                 className="text-gray-700 hover:text-purple-700 font-medium transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 About
               </Link>
-              <Link 
-                to="/cart" 
+              <Link
+                to="/cart"
                 className="text-gray-700 hover:text-purple-700 font-medium transition-colors flex items-center gap-2"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
