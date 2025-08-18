@@ -19,19 +19,23 @@ function Home() {
           <p className="text-xl md:text-2xl mb-8 text-purple-100">
             Discover amazing products delivered right to your doorstep across Pakistan
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/products">
-              <button className="bg-white text-purple-700 px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-100 transition-colors flex items-center gap-2">
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center w-full max-w-md mx-auto">
+            <Link to="/products" className="w-full sm:w-auto">
+              <button className="w-full sm:w-auto bg-white text-purple-700 px-6 sm:px-8 py-3 sm:py-4 rounded-xl text-base sm:text-lg font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
                 Shop Now
-                <ArrowRight className="w-5 h-5" />
+                <ArrowRight className="w-4 sm:w-5 h-4 sm:h-5" />
               </button>
             </Link>
-            <Link to="/about">
-              <button className="border-2 border-white text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-white hover:text-purple-700 transition-colors">
+            <Link to="/about" className="w-full sm:w-auto">
+              <button className="w-full sm:w-auto border-2 border-white text-white px-6 sm:px-8 py-3 sm:py-4 rounded-xl text-base sm:text-lg font-semibold hover:bg-white hover:text-purple-700 transition-colors">
                 Learn More
               </button>
             </Link>
           </div>
+
+
+
         </div>
       </section>
 
